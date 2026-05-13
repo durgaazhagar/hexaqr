@@ -1,0 +1,16 @@
+{
+  "name": "hexaqr-system",
+  "version": "2.0.0",
+  "description": "Secure HexaQR - Enterprise Secure QR Token System",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend dev\"",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend dev",
+    "build": "npm --prefix frontend build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
